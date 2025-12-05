@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhishList</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .account {
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* ------------WhishList-------------- */
+
+        .wishFlx {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-size: 25px;
+            background-color: #FF3B30;
+            color: white;
+            border-radius: 20px;
+            padding: 20px;
+            width: 80%;
+            height: 100px;
+            margin: auto;
+            margin-bottom: 10px;
+        }
+
+        .itemFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            gap: 60px;
+        }
+
+        .itemFlx img {
+            width: 160px;
+        }
+
+
+
+        .addCart {
+            padding: 20px 50px;
+            background-color: #FF3B30;
+            border-radius: 30px;
+            color: white;
+            text-decoration: none;
+        }
+
+        /* ---------- TABLET (≤1024px) ---------- */
+        @media (max-width: 1024px) {
+
+            .account {
+                font-size: 26px;
+                margin-bottom: 35px;
+            }
+
+            .wishFlx {
+                width: 90%;
+                font-size: 22px;
+                gap: 20px;
+                height: auto;
+                flex-wrap: wrap;
+                text-align: center;
+            }
+
+            .itemFlx {
+                gap: 30px;
+                font-size: 22px;
+                flex-wrap: wrap;
+            }
+
+            .itemFlx img {
+                width: 130px;
+            }
+
+            .addCart {
+                padding: 15px 40px;
+                font-size: 20px;
+                text-align: center;
+                display: inline-block;
+            }
+        }
+
+
+        /* ---------- MOBILE (≤768px) ---------- */
+        @media (max-width: 768px) {
+
+            .account {
+                font-size: 22px;
+                margin-bottom: 25px;
+            }
+
+            .wishFlx {
+                flex-direction: column;
+                align-items: center;
+                width: 95%;
+                font-size: 20px;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .itemFlx {
+                flex-direction: column;
+                gap: 15px;
+                font-size: 20px;
+            }
+
+            .itemFlx img {
+                width: 110px;
+            }
+
+            .addCart {
+                padding: 12px 35px;
+                font-size: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Search programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/wishList1.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+    <br>
+    <br><br><br>
+
+    <!-- ----------------Account--------------------- -->
+    <div class="account">
+        <h2>Whishlist Section</h2>
+    </div>
+    <br><br>
+    <!-- ----------------Wishlist--------------------- -->
+    <div class="wishFlx">
+        <p>My Program</p>
+        <p>Names</p>
+        <p>Subscription</p>
+        <p>Start Date</p>
+        <p>Subscription Status</p>
+    </div>
+
+
+    <div class="itemFlx">
+        <img src="image/whislistImg.png" alt="">
+        <p>Weight loss program</p>
+        <p>Rs.2,500/Mon</p>
+        <p>22 July 2025</p>
+
+        <a class="addCart" href="subscription.html">Add Subscription</a>
+    </div>
+
+    <br><br>
+
+
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

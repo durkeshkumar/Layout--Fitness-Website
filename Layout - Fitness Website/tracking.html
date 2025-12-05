@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blogs {
+            font-size: 25px;
+            text-align: center;
+        }
+
+        /* <!-- --------TrackingImg------------ --> */
+
+        .track img {
+            /* width: 100%;
+            object-fit: fill; */
+            width: 870px;
+
+            display: block;
+            margin: auto;
+        }
+
+        /* -------------Trackingf Input---------------- */
+
+        .trackingFlx {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 400px;
+        }
+
+        .dailyFlx {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            gap: 20px;
+        }
+
+        .dailyFlx Img {
+            width: 40px;
+
+        }
+
+
+        /* ----------Weekly Tracking----------------- */
+
+        .weeklyFlx {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 50px;
+
+        }
+
+        .weeklyImg {
+
+            width: 500px;
+
+        }
+
+
+        .weekly h2 {
+            font-size: 40px;
+            margin-left: 100px;
+
+        }
+
+        .weekly h3 {
+            font-size: 35px;
+            margin-left: 110px;
+        }
+
+        /* ------------Green-------------------- */
+
+        .greenFlx {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 30px;
+            font-size: 28px;
+            margin-bottom: 20px;
+            margin-left: 100px;
+        }
+
+        @media (max-width: 1024px) {
+
+            .blogs {
+                font-size: 22px;
+            }
+
+            .track img {
+                width: 90%;
+                max-width: 700px;
+            }
+
+            .trackingFlx {
+                gap: 150px;
+                justify-content: center;
+                flex-wrap: wrap;
+                text-align: center;
+            }
+
+            .dailyFlx {
+                font-size: 22px;
+                gap: 15px;
+            }
+
+            .dailyFlx img {
+                width: 35px;
+            }
+
+            .weeklyFlx {
+                gap: 30px;
+                justify-content: center;
+                flex-wrap: wrap;
+                text-align: center;
+            }
+
+            .weeklyImg {
+                width: 80%;
+                max-width: 400px;
+            }
+
+            .weekly h2,
+            .weekly h3 {
+                margin-left: 0;
+                text-align: center;
+            }
+
+            .weekly h2 {
+                font-size: 32px;
+            }
+
+            .weekly h3 {
+                font-size: 26px;
+            }
+
+            .greenFlx {
+                margin-left: 0;
+                justify-content: center;
+                font-size: 22px;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            .blogs {
+                font-size: 20px;
+            }
+
+            .track img {
+                width: 95%;
+                max-width: 350px;
+            }
+
+            .trackingFlx {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .dailyFlx {
+                font-size: 20px;
+                gap: 10px;
+            }
+
+            .dailyFlx img {
+                width: 30px;
+            }
+
+            .weeklyFlx {
+                flex-direction: column;
+                gap: 20px;
+                align-items: center;
+            }
+
+            .weeklyImg {
+                width: 95%;
+                max-width: 300px;
+            }
+
+            .weekly h2 {
+                font-size: 26px;
+                margin-left: 0;
+                text-align: center;
+            }
+
+            .weekly h3 {
+                font-size: 22px;
+                margin-left: 0;
+                text-align: center;
+            }
+
+            .greenFlx {
+                flex-direction: column;
+                font-size: 20px;
+                margin-left: 0;
+                gap: 10px;
+                text-align: center;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a class="active" href="tracking.html">Tracking</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Search programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/whishList.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+
+    <br><br><br><br><br><br>
+
+    <div class="blogs">
+        <h2>Weekly progress tracking</h2>
+    </div>
+    <br><br><br><br>
+
+
+    <!-- --------TrackingImg------------ -->
+
+    <div class="track">
+        <img src="image/weekly.png" alt="">
+    </div>
+    <br><br>
+
+    <!-- /* -------------Trackingf Input---------------- */ -->
+
+    <div class="trackingFlx">
+
+        <div class="dailyFlx">
+
+            <a href="trackingDaily.html"><img src="image/input.png" alt=""></a>
+            <p>Daily GuideWorkouts</p>
+
+        </div>
+
+        <div class="dailyFlx">
+
+            <a href="trackingNutrition.html"><img src="image/input.png" alt=""></a>
+            <p>Nutrition & Meal Plans</p>
+
+        </div>
+
+    </div>
+
+    <br><br><br><br><br>
+
+    <div class="dailyFlx">
+
+        <a href="tracking.html"><img src="image/inputColor.png" alt=""></a>
+        <p>Weekly Progress Tracking</p>
+
+    </div>
+    <br><br><br><br><br>
+
+    <div class="trackingFlx">
+
+        <div class="dailyFlx">
+
+            <a href="trackingMotivation.html"><img src="image/input.png" alt=""></a>
+            <p>Motivational Challenges</p>
+
+        </div>
+
+        <div class="dailyFlx">
+
+            <a href="trackingExpert.html" style="pointer-events: none;cursor: not-allowed;"><img src="image/input.png"
+                    alt=""></a>
+            <p>Experts Tips & Coaching</p>
+
+        </div>
+
+    </div>
+
+    <br><br><br><br><br>
+
+    <!-- ----------------WeeklyProgress--------------------- -->
+    <div class="weeklyFlx">
+
+        <div class="weekly">
+
+            <h2>Weekly Progress Tracking</h2>
+            <br><br><br><br>
+            <h3>Initial Assessment & Goal Setting</h3>
+            <br><br><br>
+
+            <div class="greenTick">
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>Baseline fitness test (strength, endurance, flexibility)</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>Body measurements (weight, BMI, waist/hip ratio)</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>Personalized goal setup (e.g., lose 5kg in 4 weeks)</p>
+                </div>
+
+            </div>
+
+            <br><br><br>
+            <h3>Performance Milestones</h3>
+            <br><br><br>
+
+            <div class="greenTick">
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>7-day streaks</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>New personal records (e.g., 30-min HIIT without stopping)</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="30">
+                    <p>Nutrition adherence for 5 consecutive days</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <!-- -------Track Chart-------- -->
+
+        <img class="weeklyImg" src="image/weeklyProgess.png" alt="">
+
+
+
+    </div>
+
+
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

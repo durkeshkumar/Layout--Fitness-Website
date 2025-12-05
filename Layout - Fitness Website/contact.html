@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContacUs</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contactMapFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+        }
+
+        .fitnessFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+            font-size: 25px;
+        }
+
+        .glow {
+            font-size: 25px;
+            margin-left: 100px;
+        }
+
+        /* ---------- TABLET (≤1024px) ---------- */
+        @media (max-width: 1024px) {
+
+            .contactMapFlx {
+                flex-direction: column;
+                gap: 40px;
+                text-align: center;
+            }
+
+            .fitnessFlx {
+                flex-direction: column;
+                gap: 30px;
+                font-size: 22px;
+                text-align: center;
+            }
+
+            .glow {
+                font-size: 22px;
+                margin-left: 0;
+                text-align: center;
+            }
+        }
+
+
+        /* ---------- MOBILE (≤768px) ---------- */
+        @media (max-width: 768px) {
+
+            .contactMapFlx {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .fitnessFlx {
+                flex-direction: column;
+                gap: 15px;
+                font-size: 18px;
+            }
+
+            .glow {
+                font-size: 18px;
+                margin-left: 0;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a class="active" href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Weight loss programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/whishList.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+
+    <br>
+
+
+    <!-- /* Wrap */ -->
+
+    <div class="wrap">
+        <img src="image/contactImg.png" alt="">
+    </div>
+    <br>
+
+    <div class="contactMapFlx">
+        <img src="image/contactMap.png" alt="" width="900">
+        <img src="image/contactSocial.png" alt="" width="450">
+    </div>
+    <br>
+
+    <div class="fitnessFlx">
+        <img src="image/fitnessContact.png" alt="" width="800">
+
+        <div class="fitness">
+            <p><b>☎︎ Need help? Our trainers are here:+91-98765 43210</b></p><br>
+            <p><b>Fitness guidance, 24/7 — Call +91-98765 43210</b></p><br>
+            <p><b>Questions about memberships? Reach us at <br> +91-98765 43210</b></p>
+        </div>
+    </div>
+    <br><br>
+    <!-- ------------------------------------- -->
+    <div class="glow">
+        <p><b>We’re here to help your Fitness glow!</b></p><br>
+        <p> Have questions about our training, activities, or nutrition advice? Our team is happy to assist you.</p>
+        <br><br><br>
+        <p>  Our team is always ready to assist you. Whether you're looking for course recommendations, facing technical
+            issues, or simply <br> want to share your thoughts — we’d love to hear from you.</p>
+    </div>
+
+
+
+
+    <br><br><br>
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

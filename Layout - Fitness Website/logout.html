@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogOut</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .account {
+            font-size: 30px;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* ----------------------------- */
+
+        .page {
+            max-width: 1200px;
+            margin: 28px auto;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 48px;
+            align-items: start;
+            padding: 24px;
+            box-sizing: border-box;
+        }
+
+        /* Left navigation column */
+        .sidebar {
+            padding-left: 10px;
+        }
+
+        .nav-btn {
+            display: block;
+            width: 450px;
+            padding: 40px 18px;
+            border-radius: 16px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 20px;
+            /* color: #ffffff; */
+            text-decoration: none;
+            margin-bottom: 28px;
+            box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.18);
+            border: 1px solid black;
+        }
+
+        .nav-yellow {
+            background: white;
+            color: black;
+        }
+
+        .nav-black {
+            background: #FF3B30 ;
+            color: white;
+        }
+
+        /* Right content */
+        .content {
+            padding-right: 18px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .title {
+            margin-top: 36px;
+            font-size: 44px;
+            font-weight: 500;
+            letter-spacing: 0.2px;
+        }
+
+        .message {
+            margin-top: 28px;
+            font-size: 30px;
+            color: #666;
+            max-width: 640px;
+            text-align: center;
+            margin-left: 250px;
+
+        }
+
+        .action-area {
+            margin-top: 46px;
+            width: 100%;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .action-wrap {
+            margin-left: 40%;
+        }
+
+        .logout-btn {
+            display: inline-block;
+            padding: 25px 75px;
+            border-radius: 14px;
+            background: #FF3B30 ;
+            color: #fff;
+            font-size: 23px;
+            font-weight: 600;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 6px 6px 10px rgba(0, 0, 0, 0.18);
+            cursor: pointer;
+            margin-left: 50px;
+
+        }
+
+        @media (max-width: 600px) {
+
+            .page {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 16px;
+                max-width: 100%;
+            }
+
+            .sidebar {
+                padding-left: 0;
+                text-align: center;
+            }
+
+            .nav-btn {
+                width: 100%;
+                padding: 22px;
+                font-size: 18px;
+                margin-bottom: 18px;
+            }
+
+            .content {
+                padding-right: 0;
+                text-align: center;
+            }
+
+            .title {
+                font-size: 32px;
+                margin-top: 20px;
+            }
+
+            .message {
+                font-size: 20px;
+                margin: 20px auto;
+                max-width: 90%;
+                text-align: center;
+                margin-left: 0;
+            }
+
+            .action-area {
+                justify-content: center;
+            }
+
+            .action-wrap {
+                margin-left: 0;
+            }
+
+            .logout-btn {
+                margin-left: 0;
+                padding: 16px 40px;
+                font-size: 18px;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 1024px) {
+
+            .page {
+                grid-template-columns: 260px 1fr;
+                gap: 30px;
+                padding: 20px;
+                max-width: 100%;
+            }
+
+            .nav-btn {
+                width: 100%;
+                padding: 28px;
+                font-size: 18px;
+            }
+
+            .title {
+                font-size: 38px;
+            }
+
+            .message {
+                font-size: 24px;
+                margin-left: 0;
+                text-align: center;
+                max-width: 90%;
+            }
+
+            .action-area {
+                justify-content: center;
+            }
+
+            .action-wrap {
+                margin-left: 0;
+            }
+
+            .logout-btn {
+                padding: 20px 55px;
+                font-size: 20px;
+                margin-left: 0;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Search programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/whishList.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+
+
+
+    <br><br>
+    <br><br>
+
+
+    <!-- ----------------Account--------------------- -->
+    <div class="account">
+        <h2>My Account</h2>
+    </div>
+
+    <!-- --------------------------- -->
+
+    <div class="page">
+        <aside class="sidebar" aria-label="account navigation">
+            <a href="personal.html" class="nav-btn nav-yellow" href="#">Personal Information</a>
+            <a href="myProgram.html" class="nav-btn nav-yellow" href="#">My program</a>
+            <a href="password.html" class="nav-btn nav-yellow" href="#">Password Manager</a>
+            <!-- active -->
+            <a href="logout.html" class="nav-btn nav-black" href="#" aria-current="page">Logout</a>
+        </aside>
+
+        <main class="content" role="main" aria-labelledby="logout-heading">
+            <h1 id="logout-heading" class="title">Log Out</h1>
+            <p class="message">Are you sure, you want to log out?</p>
+
+            <div class="action-area" aria-hidden="false">
+                <div class="action-wrap">
+                    <button id="confirmBtn" class="logout-btn" type="button"><a style="text-decoration: none; color: white;" href="personal.html">Yes, Logout</a></button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <br>
+    <br>
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

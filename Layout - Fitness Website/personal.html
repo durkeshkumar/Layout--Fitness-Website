@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PersonalInfo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .account {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 400px;
+            margin-left: 700px;
+
+            font-size: 30px;
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+
+        /* ---------------------- */
+        .container {
+            /* max-width: 1200px; */
+            margin: auto;
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 300px;
+            padding: 20px;
+            box-sizing: border-box;
+            margin-left: 100px;
+        }
+
+        .side a {
+            display: block;
+            width: 450px;
+            padding: 40px;
+            font-size: 20px;
+            font-weight: 700;
+            text-align: center;
+            border-radius: 16px;
+            margin-bottom: 25px;
+            text-decoration: none;
+            box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.25);
+            border: 2px solid black;
+
+        }
+
+        .black {
+            background: #FF3B30;
+            color: white;
+
+        }
+
+        .yellow {
+            background: white;
+            color: black;
+        }
+
+        label {
+            font-size: 23px;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        .input {
+            width: 80%;
+            height: 80px;
+            padding: 15px 18px;
+            border: 2px solid #2b2b2b;
+            border-radius: 14px;
+            background: #FF3B30;
+
+            font-size: 18px;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        .input:focus {
+            border-color: #111;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .field {
+            margin-bottom: 24px;
+        }
+
+        .submit {
+            padding: 25px 80px;
+            background: #FF3B30;
+            color: #fff;
+            border: none;
+            border-radius: 20px;
+            font-size: 20px;
+            font-weight: 600;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+            border: 2px solid black;
+            cursor: pointer;
+        }
+
+        .col-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        @media (max-width: 600px) {
+
+            .account {
+                font-size: 24px;
+                margin-bottom: 30px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+                gap: 24px;
+                padding: 16px;
+                margin-left: 0;
+            }
+
+            .side {
+                text-align: center;
+            }
+
+            .side a {
+                width: 100%;
+                padding: 22px;
+                font-size: 18px;
+                margin-bottom: 18px;
+            }
+
+            label {
+                font-size: 18px;
+            }
+
+            .input {
+                width: 100%;
+                height: auto;
+                padding: 12px 14px;
+                font-size: 16px;
+            }
+
+            .field {
+                margin-bottom: 18px;
+            }
+
+            .submit {
+                width: 100%;
+                padding: 16px 20px;
+                font-size: 18px;
+            }
+
+            .col-2 {
+                grid-template-columns: 1fr;
+                /* stack fields vertically */
+                gap: 16px;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 1024px) {
+
+            .account {
+                font-size: 26px;
+            }
+
+            .container {
+                grid-template-columns: 260px 1fr;
+                gap: 60px;
+                padding: 20px;
+                margin-left: 0;
+            }
+
+            .side a {
+                width: 100%;
+                padding: 28px;
+                font-size: 18px;
+            }
+
+            label {
+                font-size: 20px;
+            }
+
+            .input {
+                width: 100%;
+                height: 60px;
+                padding: 14px 16px;
+                font-size: 17px;
+            }
+
+            .submit {
+                padding: 18px 50px;
+                font-size: 19px;
+            }
+
+            .col-2 {
+                grid-template-columns: 1fr 1fr;
+                gap: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Search programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/whishList.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+
+    <!-- ----------------Account--------------------- -->
+    <div class="account">
+        <h2>My Account</h2>
+        <img src="image/myaccount.png" alt="" width="200">
+    </div>
+
+    <!-- ------------------------------- -->
+
+
+    <div class="container">
+
+        <div class="side">
+            <a href="personal.html" class="black">Personal Information</a>
+            <a href="myProgram.html" class="yellow">My Program</a>
+            <a href="password.html" class="yellow">Password Manager</a>
+            <a href="logout.html" class="yellow">Logout</a>
+        </div>
+
+        <div>
+            <div class="col-2">
+                <div class="field">
+                    <label>First Name</label>
+                    <input id="firstName" class="input" type="text" placeholder="First name">
+                </div>
+
+                <div class="field">
+                    <label>Last Name</label>
+                    <input id="lastName" class="input" type="text" placeholder="Last name">
+                </div>
+            </div>
+
+            <div class="field">
+                <label>E-mail</label>
+                <input id="email" class="input" type="text" placeholder="email">
+            </div>
+
+            <div class="field">
+                <label>Phone</label>
+                <input id="phone" class="input" type="text" placeholder="phone">
+            </div>
+
+            <div class="field">
+                <label>Gender</label>
+                <input id="gender" class="input" type="text" placeholder="gender">
+            </div>
+
+            <button class="submit">Update Change</button>
+        </div>
+
+    </div>
+
+    <script>
+        // sample values
+        var data = {
+            firstName: "Amjath",
+            lastName: "Althaf",
+            email: "amjaann@gmail.com",
+            phone: "7867980688",
+            gender: "Male"
+        };
+
+        // individual auto-fill
+        document.getElementById("firstName").addEventListener("focus", function () {
+            this.value = data.firstName;
+        });
+
+        document.getElementById("lastName").addEventListener("focus", function () {
+            this.value = data.lastName;
+        });
+
+        document.getElementById("email").addEventListener("focus", function () {
+            this.value = data.email;
+        });
+
+        document.getElementById("phone").addEventListener("focus", function () {
+            this.value = data.phone;
+        });
+
+        document.getElementById("gender").addEventListener("focus", function () {
+            this.value = data.gender;
+        });
+    </script>
+
+    <br><br>
+    <br><br>
+
+    <br>
+    <br>
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

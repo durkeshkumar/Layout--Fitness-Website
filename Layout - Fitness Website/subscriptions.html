@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blogs {
+            font-size: 25px;
+            text-align: center;
+        }
+
+
+        /* ----------Plan-------------- */
+
+        .planFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+
+        }
+
+        .plan {
+            text-align: center;
+            background-color: white;
+            padding: 30px;
+            width: 330px;
+            height: 420px;
+            border-radius: 10px;
+            box-shadow: 1px 1px 25px 0px black;
+        }
+
+        .plan h3 {
+            font-size: 25px;
+        }
+
+        .price {
+            color: rgb(108, 103, 103);
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .trail {
+            background-color: black;
+            color: white;
+            padding: 10px;
+            width: 200px;
+            border-radius: 10px;
+            display: block;
+            margin: auto;
+        }
+
+        .greenFlx {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 20px;
+            font-size: 12px;
+            margin-bottom: 10px;
+            margin-left: 50px;
+            font-weight: bold;
+
+        }
+
+        .subFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        /* <!-- -------------PlanDetails----------------- --> */
+
+        .plandetailsFlx {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+
+        }
+
+        .plandetails {
+            font-size: 27px;
+
+        }
+
+        .detailsFlx {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            font-size: 27px;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        /* ---------- TABLET (≤1024px) ---------- */
+        @media (max-width: 1024px) {
+
+            .blogs {
+                font-size: 22px;
+            }
+
+            .planFlx {
+                gap: 60px;
+                flex-wrap: wrap;
+            }
+
+            .plan {
+                width: 280px;
+                height: auto;
+            }
+
+            .greenFlx {
+                margin-left: 0;
+                justify-content: center;
+                font-size: 11px;
+                gap: 15px;
+            }
+
+            .subFlx {
+                gap: 15px;
+            }
+
+            .plandetailsFlx {
+                gap: 80px;
+                flex-wrap: wrap;
+            }
+
+            .plandetails {
+                font-size: 24px;
+                text-align: center;
+            }
+
+            .detailsFlx {
+                gap: 25px;
+                font-size: 22px;
+                flex-wrap: wrap;
+            }
+        }
+
+
+        /* ---------- MOBILE (≤768px) ---------- */
+        @media (max-width: 768px) {
+
+            .blogs {
+                font-size: 20px;
+            }
+
+            .planFlx {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .plan {
+                width: 90%;
+                max-width: 350px;
+                height: auto;
+            }
+
+            .greenFlx {
+                flex-direction: column;
+                align-items: center;
+                margin-left: 0;
+                font-size: 11px;
+                gap: 8px;
+                text-align: center;
+            }
+
+            .subFlx {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .plandetailsFlx {
+                flex-direction: column;
+                gap: 25px;
+                text-align: center;
+            }
+
+            .plandetails {
+                font-size: 20px;
+            }
+
+            .detailsFlx {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+                font-size: 18px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ------------- NavBar ---------------  -->
+    <nav>
+        <div class="brandImg">
+            <img class="brandOne" src="image/brandLogo.png" alt="">
+        </div>
+
+        <div class="navFlx">
+
+            <div class="navLink">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a href="tracking.html">Tracking</a>
+                <a class="active" href="subscriptions.html">Subscriptions</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact us</a>
+            </div>
+
+            <div class="Navsearch">
+                <p>Weight loss programs</p>
+                <img src="image/search.png" alt="">
+            </div>
+        </div>
+
+        <div class="register">
+            <img id="myAccountBtn" src="image/myaccount.png" alt="myAccounts" width="100">
+            <a href="wishList.html"><img src="image/whishList.png" alt="" width="50"></a>
+            <img id="bellBtn" src="image/notification.png" alt="" width="50">
+        </div>
+    </nav>
+
+    <div id="myAccountBox" class="myAccount">
+        <h2>My Accounts</h2><br>
+        <div class="myaccountLine"></div>
+        <br>
+
+        <a href="personal.html">
+            <p>Personal Information</p>
+        </a>
+        <a href="myProgram.html">
+            <p>My Program</p>
+        </a>
+
+        <a href="password.html">
+            <p>Password Manager</p>
+        </a>
+        <a href="logout.html">
+            <p>Logout</p>
+        </a>
+    </div>
+
+    <!-- ---notification----- -->
+    <div class="notification">
+        <div class="notiFlx">
+            <p><b>Program Notification Messages</b></p>
+            <img id="closeNoti" src="image/close.png" alt="" width="20">
+        </div>
+
+        <p>
+            1.New program Available <br>
+            New program Alert! <br>
+            Advanced fitneswellness Techniques” is now live. Start learning the latest in
+            worldwide and user flows today.
+        </p>
+
+    </div>
+
+    <br><br><br><br><br><br>
+
+    <div class="blogs">
+        <h2>Subscription</h2>
+    </div>
+    <br><br><br><br>
+
+    <!-- -----------PlanFLx----------------------- -->
+
+    <div class="planFlx">
+
+        <!-- basic -->
+
+        <div class="plan">
+
+            <h3>Basic PLan</h3><br>
+
+            <p class="price">$7/Mon</p><br>
+
+            <p class="trail">No Free Trail</p><br>
+
+            <div class="green">
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Limited Access Only</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>Group challenges</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>All Resources</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>Nutrition tracking</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>Trainer support</p>
+                </div>
+
+            </div>
+
+            <div class="subFlx">
+                <img src="image/subscribe.png" alt="" width="160">
+                <img src="image/view.png" alt="" width="100">
+            </div>
+
+        </div>
+
+
+        <!-- Premium -->
+
+        <div class="plan">
+
+            <h3>Premium PLan</h3><br>
+
+            <p style="color: rgb(37, 154, 243);" class="price">$39/Mon</p><br>
+
+            <p style="background-color:rgb(37, 154, 243);" class="trail">14 Days Free Trail</p><br>
+
+            <div class="green">
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Access to advanced workouts</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Group challenges</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>All Resources</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Nutrition tracking</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Trainer support</p>
+                </div>
+
+            </div>
+
+            <div class="subFlx">
+                <img src="image/subscribe.png" alt="" width="160">
+                <img src="image/view.png" alt="" width="100">
+            </div>
+
+        </div>
+
+
+        <!-- Standard -->
+
+        <div class="plan">
+
+            <h3>Standard PLan</h3><br>
+
+            <p style="color: #FF3B30 ;" class="price">$19/Mon</p><br>
+
+            <p style="background-color:#FF3B30;" class="trail">7 Free Trail</p><br>
+
+            <div class="green">
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Access to advanced workouts</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/greenTick.png" alt="" width="20">
+                    <p>Group challenges</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>All Resources</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>Nutrition tracking</p>
+                </div>
+
+                <div class="greenFlx">
+                    <img src="image/wrong.png" alt="" width="20">
+                    <p>Trainer support</p>
+                </div>
+
+            </div>
+
+            <div class="subFlx">
+                <img src="image/subscribe.png" alt="" width="160">
+                <img src="image/view.png" alt="" width="100">
+            </div>
+
+        </div>
+
+    </div>
+
+    <br><br><br><br><br><br><br>
+
+    <!-- -------------PlanDetails----------------- -->
+
+    <div class="plandetailsFlx">
+
+        <div class="plandetails">
+
+            <p><b>Basic Plan details</b></p>
+            <br><br><br>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Limited (Beginner Only)</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>10 Videos</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Mobile Only</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>₹199/month</p>
+            </div>
+
+        </div>
+
+
+        <div class="plandetails">
+
+            <p><b>Premium Plan details</b></p>
+            <br><br><br>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Basic to Intermediate</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>20+ Videos</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Mobile Only</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>₹499/month</p>
+            </div>
+
+        </div>
+
+
+        <div class="plandetails">
+
+            <p><b>Standard Plan details</b></p>
+            <br><br><br>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Full Access (All levels)</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>200+ HD Tutorials</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>Mobile + Web</p>
+            </div>
+
+            <div class="detailsFlx">
+                <img src="image/greenTick.png" alt="" width="30">
+                <p>₹999/month</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <br><br><br>
+    <!-- ----------------footer--------------------- -->
+
+    <!-- <hr class="footLine"> -->
+    <div class="footer">
+
+        <div class="footerflx">
+
+            <div class="brandImg">
+                <img class="footerimg" src="image/brandLogo.png" alt="">
+            </div>
+
+            <div class="content">
+                <h3>About Us</h3>
+                <p>Who We Are</p>
+                <p>Our Mission</p>
+                <p>How It Works</p>
+                <p>Success</p>
+                <p>Courses</p>
+
+            </div>
+
+            <div class="content">
+                <h3>Quick Links</h3>
+                <p> Browse</p>
+                <p>Packages</p>
+                <p>Categories</p>
+                <p>Support</p>
+                <p>Blog</p>
+            </div>
+
+            <div class="content">
+                <h3>Feature</h3>
+                <p>HIIT</p>
+                <p>Strength Yoga</p>
+                <p>Cardio</p>
+                <p>Cycling</p>
+            </div>
+
+            <div class="content">
+                <h3>Conatct & Social</h3>
+                <p>123 saik Street, CHennai, Tn</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscentre.com</p>
+            </div>
+
+            <div class="footSocial">
+
+                <img class="footerimg" src="image/footdumbells.png" alt="">
+                <br>
+
+                <img src="image/footSocial.png" alt="" width="200">
+
+            </div>
+
+        </div>
+
+        <div class="copyRights">
+            <p>© 2025 Fitness Centre. All rights reserved.</p>
+            <p><b>Terms & Conditions | Privacy Policy</b></p>
+        </div>
+        <br>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
